@@ -1,0 +1,80 @@
+# ==================================================================================================
+# GENERAL SETTINGS
+# ==================================================================================================
+
+# Package type. Must be plugin4 for plugins.
+type: plugin4
+
+# Name that identifies the plugin.
+name: PowerPointBuilder
+
+# Plugin name that is shown to the user.
+displayName: PowerPoint Maestro
+
+# Short description of the plugin.
+description: Build and present PowerPoint decks from your Loupedeck CT or Live. Context-aware Smart folder plus menus for shapes, text, WordArt, fill and line colors, align, picture shapes, animations, transitions, tables and media, dials for rotate, scale, size and position, and slideshow control that keeps PowerPoint in the background while you screen share. Windows and Mac (Merge Shapes, Remove Background and Name Object are Windows only).
+
+# Name of the plugin library file.
+pluginFileName: PowerPointBuilderPlugin.dll
+
+# Plugin version.
+version: 2.3
+
+# Author of the plugin. The author can be a company or an individual developer.
+author: jvzuck
+
+# Copyright information.
+copyright: Copyright © 2026 jvzuck. MIT License.
+
+
+# ==================================================================================================
+# PLUGIN PROPERTIES
+# ==================================================================================================
+
+# Location of plugin files on Windows (relative to the plugin base directory).
+# This parameter is required to support Windows.
+pluginFolderWin: bin
+pluginFolderMac: bin
+
+# Location of plugin files on macOS (relative to the plugin base directory).
+# This parameter is required to support Mac.
+#pluginFolderMac: bin
+
+# List of devices the plugin is optimized for.
+supportedDevices:
+    # LoupedeckCtFamily covers the following devices: Loupedeck CT, Live and Live S.
+    - LoupedeckCtFamily
+
+    # LoupedeckPlusFamily covers Loupedeck+ device. Uncomment the following line to support Loupedeck+.
+    #- LoupedeckPlusFamily
+
+# List of plugin capabilities.
+pluginCapabilities:
+    # Uncomment the following line if this plugin is an application plugin.
+    - HasApplication
+
+    # Uncomment the following line if the plugin sends keyboard shortcuts to the target application.
+    #- ActivatesApplication
+
+# Minimum Logi Plugin Service version supported by the plugin.
+minimumLoupedeckVersion: 6.4
+
+
+# ==================================================================================================
+# LOUPEDECK MARKETPLACE SETTINGS
+# ==================================================================================================
+
+# Name of the license that the plugin is licensed under. Select the one that you prefer.
+# NOTE: GPL license is not compatible with Loupedeck Marketplace.
+license: MIT
+
+# URL of the plugin license.
+licenseUrl: https://opensource.org/licenses/MIT
+
+# URL of the support page where the users can send improvement suggestions and report bugs.
+# The URL is shown in Loupedeck Marketplace. The page can be for example a GitHub issues page.
+# NOTE: This setting is recommended when publishing the plugin in Loupedeck Marketplace.
+supportPageUrl: https://github.com/jvzuck/PowerPointMaestro/issues
+
+# URL of the plugin homepage. The URL is shown in Loupedeck Marketplace.
+homePageUrl: https://github.com/jvzuck/PowerPointMaestro
